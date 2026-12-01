@@ -1,10 +1,10 @@
 {
   "payload": {
     "schema": 1,
-    "mcp_url": "https://costume-viruses-script-luggage.trycloudflare.com/mcp",
-    "board_url": "https://costume-viruses-script-luggage.trycloudflare.com/apps/deck/board/2",
-    "issued_at": "2026-12-01T06:50:10.082520+00:00",
-    "expires_at": "2026-12-02T06:50:10.082520+00:00"
+    "mcp_url": "https://than-strictly-trains-assumes.trycloudflare.com/mcp",
+    "board_url": "https://than-strictly-trains-assumes.trycloudflare.com/apps/deck/board/2",
+    "issued_at": "2026-12-01T12:43:45.741990+00:00",
+    "expires_at": "2026-12-02T12:43:45.741990+00:00"
   },
-  "signature": "U0en6RUEieFkRQ+WmvXilqv3NuLb4792ztqmB0xj3iRwwdvlXc8Q+AInQhBdYmq0KQ8rRJ81dykTK/qu8PMBCA=="
+  "signature": "BHM18Am8tpAUIOWicdefntGLzBsB/e72c/6OF5yCFSiyDx/nSPk2baBWj7479msjeeOedAWKZ0PwPViEMaMpAw=="
 }
