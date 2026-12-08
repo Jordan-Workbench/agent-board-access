@@ -3,8 +3,8 @@
     "schema": 1,
     "mcp_url": "https://than-strictly-trains-assumes.trycloudflare.com/mcp",
     "board_url": "https://than-strictly-trains-assumes.trycloudflare.com/apps/deck/board/2",
-    "issued_at": "2026-12-07T12:49:36.436136+00:00",
-    "expires_at": "2026-12-08T12:49:36.436136+00:00"
+    "issued_at": "2026-12-08T00:50:41.488335+00:00",
+    "expires_at": "2026-12-09T00:50:41.488335+00:00"
   },
-  "signature": "6XqLKbSywN2qIR0eFBvIfrCPjYMngtKzWvdeJJxyIIawql4SasNmutcJ7ZfQGGMebLYNI7ogBfb4F+OqmSzWCg=="
+  "signature": "icagNYRo9WR0M2GbArZ1RRjlawmPWO9Pp6vTXt0yYB/3PCvQKWWVwbo/G+ycLwy1iO7WnsZh6nlxFcONuX9qAA=="
 }
